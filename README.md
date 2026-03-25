@@ -25,3 +25,5 @@
 * s3-lifecycle-policy.png (Lifecycle rules for logs bucket)
 * s3-intelligent-tiering.png (Data bucket tiering configuration)
 * s3-storage-lens.png (Storage Lens dashboard/configuration)
+
+# Submit
