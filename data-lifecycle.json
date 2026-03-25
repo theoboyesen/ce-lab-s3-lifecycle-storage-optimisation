@@ -1,0 +1,17 @@
+{
+  "Rules": [
+    {
+      "ID": "TransitionToIntelligentTiering",
+      "Status": "Enabled",
+      "Filter": {
+        "Prefix": "analytics/"
+      },
+      "Transitions": [
+        {
+          "Days": 30,
+          "StorageClass": "INTELLIGENT_TIERING"
+        }
+      ]
+    }
+  ]
+}
